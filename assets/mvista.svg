@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>WVista: three flowers inside the WaveDSP orange-set ring</title>
+  <defs>
+    <linearGradient id="center" gradientUnits="userSpaceOnUse" x1="56" y1="40" x2="200" y2="224">
+      <stop offset="0" stop-color="#202832"/>
+      <stop offset="1" stop-color="#040609"/>
+    </linearGradient>
+    <linearGradient id="green" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#A0FF8A"/>
+      <stop offset="0.45" stop-color="#23DF36"/>
+      <stop offset="1" stop-color="#07851A"/>
+    </linearGradient>
+    <linearGradient id="orange" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#FFE2C2"/>
+      <stop offset="0.45" stop-color="#FFB570"/>
+      <stop offset="1" stop-color="#D6752B"/>
+    </linearGradient>
+    <linearGradient id="red" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#FFC4B8"/>
+      <stop offset="0.45" stop-color="#FF5048"/>
+      <stop offset="1" stop-color="#A90E22"/>
+    </linearGradient>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#B4DFFF"/>
+      <stop offset="0.45" stop-color="#428EFF"/>
+      <stop offset="1" stop-color="#123A9B"/>
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="sheen" gradientUnits="userSpaceOnUse" cx="128" cy="128" r="116">
+      <stop offset="0.75862" stop-color="#000000" stop-opacity="0.35"/>
+      <stop offset="0.80" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="0.87" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="0.95" stop-color="#000000" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.28"/>
+    </radialGradient>
+    <linearGradient id="leaves" gradientUnits="userSpaceOnUse" x1="100" y1="125" x2="154" y2="209">
+      <stop offset="0" stop-color="#B2F98E"/>
+      <stop offset="0.45" stop-color="#46BC4A"/>
+      <stop offset="1" stop-color="#14602B"/>
+    </linearGradient>
+    <linearGradient id="flowerred" gradientUnits="userSpaceOnUse" x1="131" y1="57" x2="176" y2="115">
+      <stop offset="0" stop-color="#FFD1C5"/>
+      <stop offset="0.4" stop-color="#FF6964"/>
+      <stop offset="1" stop-color="#B82040"/>
+    </linearGradient>
+    <linearGradient id="flowerblue" gradientUnits="userSpaceOnUse" x1="65" y1="83" x2="110" y2="140">
+      <stop offset="0" stop-color="#D3EBFF"/>
+      <stop offset="0.4" stop-color="#68ACFF"/>
+      <stop offset="1" stop-color="#2855BA"/>
+    </linearGradient>
+    <linearGradient id="flowerpurple" gradientUnits="userSpaceOnUse" x1="106" y1="130" x2="150" y2="185">
+      <stop offset="0" stop-color="#F2D9FF"/>
+      <stop offset="0.4" stop-color="#C382FF"/>
+      <stop offset="1" stop-color="#7432B5"/>
+    </linearGradient>
+    <linearGradient id="petalgloss" gradientUnits="userSpaceOnUse" x1="75" y1="55" x2="165" y2="191">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="pearl" gradientUnits="userSpaceOnUse" x1="86" y1="70" x2="143" y2="175">
+      <stop offset="0" stop-color="#FFF8EE"/>
+      <stop offset="0.55" stop-color="#F9DBE5"/>
+      <stop offset="1" stop-color="#C880A1"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#center)" d="M244 128 A116 116 0 1 1 12 128 A116 116 0 1 1 244 128 Z"/>
+  <path fill="url(#green)" d="M12 128 A116 116 0 0 1 128 12 L128 40 A88 88 0 0 0 40 128 Z"/>
+  <path fill="url(#orange)" d="M128 12 A116 116 0 0 1 244 128 L216 128 A88 88 0 0 0 128 40 Z"/>
+  <path fill="url(#red)" d="M244 128 A116 116 0 0 1 128 244 L128 216 A88 88 0 0 0 216 128 Z"/>
+  <path fill="url(#blue)" d="M128 244 A116 116 0 0 1 12 128 L40 128 A88 88 0 0 0 128 216 Z"/>
+  <path fill="url(#sheen)" d="M244 128 A116 116 0 1 1 12 128 A116 116 0 1 1 244 128 Z M216 128 A88 88 0 1 0 40 128 A88 88 0 1 0 216 128 Z"/>
+  <path fill="none" stroke="url(#rim)" stroke-width="1.5" d="M243 128 A115 115 0 1 1 13 128 A115 115 0 1 1 243 128 Z"/>
+  <path fill="none" stroke="url(#leaves)" stroke-width="4" d="M137 202 Q151 161 149 111 M137 202 Q110 167 94 136 M137 202 Q128 189 129 178"/>
+  <path fill="url(#leaves)" d="M135 192 Q116 174 106 178 Q112 197 135 192 Z M141 184 Q160 165 165 169 Q163 190 141 184 Z"/>
+  <path fill="none" stroke="url(#petalgloss)" stroke-width="1" d="M111 181 Q120 185 131 190 M145 182 Q153 178 161 173"/>
+  <path fill="url(#flowerred)" stroke="url(#petalgloss)" stroke-width="1.2" d="M148.556 80.884 C135.576 67.649 138.271 56.801 153 56.760 C167.729 56.801 170.424 67.649 157.444 80.884 C166.020 64.449 177.170 63.659 181.760 77.655 C186.273 91.676 176.789 97.591 160.190 89.336 C178.471 92.414 182.667 102.774 170.775 111.465 C158.835 120.090 150.278 112.897 153 94.560 C155.722 112.897 147.165 120.090 135.225 111.465 C123.333 102.774 127.529 92.414 145.810 89.336 C129.211 97.591 119.727 91.676 124.240 77.655 C128.830 63.659 139.980 64.449 148.556 80.884 Z"/>
+  <path fill="none" stroke="url(#petalgloss)" stroke-width="1.6" d="M153 78.600 Q151.157 71.993 153 65.160 M160.989 84.404 Q166.703 80.610 173.771 80.251 M157.937 93.796 Q163.312 98.058 165.837 104.669 M148.063 93.796 Q145.670 100.224 140.163 104.669 M145.011 84.404 Q138.158 84.115 132.229 80.251"/>
+  <path fill="url(#pearl)" d="M160 87 A7 7 0 1 1 146 87 A7 7 0 1 1 160 87 Z"/>
+  <path fill="url(#flowerblue)" stroke="url(#petalgloss)" stroke-width="1.2" d="M83.715 106.102 C71.198 93.340 73.797 82.879 88 82.840 C102.203 82.879 104.802 93.340 92.285 106.102 C100.555 90.254 111.307 89.493 115.733 102.989 C120.085 116.509 110.939 122.213 94.933 114.253 C112.561 117.221 116.608 127.211 105.140 135.591 C93.626 143.908 85.375 136.972 88 119.290 C90.625 136.972 82.374 143.908 70.860 135.591 C59.392 127.211 63.439 117.221 81.067 114.253 C65.061 122.213 55.915 116.509 60.267 102.989 C64.693 89.493 75.445 90.254 83.715 106.102 Z"/>
+  <path fill="none" stroke="url(#petalgloss)" stroke-width="1.6" d="M88 103.900 Q86.223 97.529 88 90.940 M95.704 109.497 Q101.214 105.838 108.029 105.492 M92.761 118.553 Q97.944 122.663 100.379 129.038 M83.239 118.553 Q80.931 124.752 75.621 129.038 M80.296 109.497 Q73.688 109.218 67.971 105.492"/>
+  <path fill="url(#pearl)" d="M95 112 A7 7 0 1 1 81 112 A7 7 0 1 1 95 112 Z"/>
+  <path fill="url(#flowerpurple)" stroke="url(#petalgloss)" stroke-width="1.2" d="M124.874 152.321 C112.820 140.031 115.323 129.958 129 129.920 C142.677 129.958 145.180 140.031 133.126 152.321 C141.090 137.060 151.443 136.327 155.706 149.323 C159.896 162.342 151.090 167.835 135.676 160.169 C152.652 163.027 156.548 172.648 145.505 180.717 C134.418 188.726 126.473 182.048 129 165.020 C131.527 182.048 123.582 188.726 112.495 180.717 C101.452 172.648 105.348 163.027 122.324 160.169 C106.910 167.835 98.104 162.342 102.294 149.323 C106.557 136.327 116.910 137.060 124.874 152.321 Z"/>
+  <path fill="none" stroke="url(#petalgloss)" stroke-width="1.6" d="M129 150.200 Q127.289 144.065 129 137.720 M136.418 155.590 Q141.725 152.066 148.287 151.733 M133.585 164.310 Q138.575 168.268 140.920 174.407 M124.415 164.310 Q122.193 170.280 117.080 174.407 M121.582 155.590 Q115.218 155.321 109.713 151.733"/>
+  <path fill="url(#pearl)" d="M136 158 A7 7 0 1 1 122 158 A7 7 0 1 1 136 158 Z"/>
+</svg>

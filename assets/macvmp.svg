@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>WinVMP: Ayu orange filmstrip and play button inside the WaveDSP orange-set ring</title>
+  <defs>
+    <linearGradient id="center" gradientUnits="userSpaceOnUse" x1="56" y1="40" x2="200" y2="224">
+      <stop offset="0" stop-color="#202832"/>
+      <stop offset="1" stop-color="#040609"/>
+    </linearGradient>
+    <linearGradient id="green" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#A0FF8A"/>
+      <stop offset="0.45" stop-color="#23DF36"/>
+      <stop offset="1" stop-color="#07851A"/>
+    </linearGradient>
+    <linearGradient id="orange" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#FFE2C2"/>
+      <stop offset="0.45" stop-color="#FFB570"/>
+      <stop offset="1" stop-color="#D6752B"/>
+    </linearGradient>
+    <linearGradient id="red" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#FFC4B8"/>
+      <stop offset="0.45" stop-color="#FF5048"/>
+      <stop offset="1" stop-color="#A90E22"/>
+    </linearGradient>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#B4DFFF"/>
+      <stop offset="0.45" stop-color="#428EFF"/>
+      <stop offset="1" stop-color="#123A9B"/>
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="sheen" gradientUnits="userSpaceOnUse" cx="128" cy="128" r="116">
+      <stop offset="0.75862" stop-color="#000000" stop-opacity="0.35"/>
+      <stop offset="0.80" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="0.87" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="0.95" stop-color="#000000" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.28"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#center)" d="M244 128 A116 116 0 1 1 12 128 A116 116 0 1 1 244 128 Z"/>
+  <path fill="url(#green)" d="M12 128 A116 116 0 0 1 128 12 L128 40 A88 88 0 0 0 40 128 Z"/>
+  <path fill="url(#orange)" d="M128 12 A116 116 0 0 1 244 128 L216 128 A88 88 0 0 0 128 40 Z"/>
+  <path fill="url(#red)" d="M244 128 A116 116 0 0 1 128 244 L128 216 A88 88 0 0 0 216 128 Z"/>
+  <path fill="url(#blue)" d="M128 244 A116 116 0 0 1 12 128 L40 128 A88 88 0 0 0 128 216 Z"/>
+  <path fill="url(#sheen)" d="M244 128 A116 116 0 1 1 12 128 A116 116 0 1 1 244 128 Z M216 128 A88 88 0 1 0 40 128 A88 88 0 1 0 216 128 Z"/>
+  <path fill="none" stroke="url(#rim)" stroke-width="1.5" d="M243 128 A115 115 0 1 1 13 128 A115 115 0 1 1 243 128 Z"/>
+  <path fill="#FF8F40" fill-rule="evenodd" d="M67 80 h34 v96 h-34 Z M70 85 h6 v8 h-6 Z M92 85 h6 v8 h-6 Z M70 101 h6 v8 h-6 Z M92 101 h6 v8 h-6 Z M70 117 h6 v8 h-6 Z M92 117 h6 v8 h-6 Z M70 133 h6 v8 h-6 Z M92 133 h6 v8 h-6 Z M70 149 h6 v8 h-6 Z M92 149 h6 v8 h-6 Z M70 165 h6 v8 h-6 Z M92 165 h6 v8 h-6 Z M80 86 h8 v40 h-8 Z M80 130 h8 v40 h-8 Z"/>
+  <path fill="#FF8F40" d="M113 86 L189 128 L113 170 Z"/>
+</svg>
