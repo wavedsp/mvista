@@ -50,8 +50,8 @@ NSString* aboutDetails()
     case ProductId::MVista:
         break;
     }
-    return @"macOS port of WVista. Images are decoded with ImageIO and shown as 8-bit sRGB; HDR images and video are rendered "
-            "to SDR. Video uses AVFoundation with VideoToolbox hardware decoding.";
+    return @"macOS ports of WVista, MIPV and MVMP. Images are decoded with ImageIO and shown as 8-bit sRGB; HDR images and "
+            "video are rendered to SDR. Video uses AVFoundation with VideoToolbox hardware decoding.";
 }
 
 NSArray<NSString*>* const ModeLabels = @[@"One file only", @"In order", @"List loop", @"Shuffle", @"Random", @"One file loop"];
@@ -3248,13 +3248,15 @@ NSString* functionKey(unichar key) { return [NSString stringWithCharacters:&key 
 - (void)about:(id)sender
 {
     (void)sender;
-    NSAlert* alert = [[NSAlert alloc] init];
-    alert.icon = NSApp.applicationIconImage;
     const Product& product = Product::current();
-    alert.messageText = [ns(product.name) stringByAppendingString:@" " MVISTA_VERSION];
-    alert.informativeText = [NSString stringWithFormat:@"%@\n\n%@\n\nSettings: %@", ns(product.description), aboutDetails(),
-                             ns(_store->directory().string())];
-    [alert beginSheetModalForWindow:self.window completionHandler:nil];
+    [NSApp orderFrontStandardAboutPanelWithOptions:@{
+        NSAboutPanelOptionApplicationName: ns(product.name),
+        NSAboutPanelOptionApplicationVersion: @MVISTA_VERSION,
+        NSAboutPanelOptionVersion: ns(product.description),
+        NSAboutPanelOptionCredits:
+            [[NSAttributedString alloc] initWithString:
+                [NSString stringWithFormat:@"%@\n\nSettings: %@", aboutDetails(), ns(_store->directory().string())]]
+    }];
 }
 
 #pragma mark - Close
